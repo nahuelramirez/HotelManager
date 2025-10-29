@@ -1,0 +1,162 @@
+[
+    {
+        "tipo": "SIMPLE",
+        "estado": "DISPONIBLE",
+        "precio": 25000,
+        "numero": 1,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "SIMPLE",
+        "estado": "DISPONIBLE",
+        "precio": 25000,
+        "numero": 2,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "SIMPLE",
+        "estado": "DISPONIBLE",
+        "precio": 25000,
+        "numero": 3,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "SIMPLE",
+        "estado": "DISPONIBLE",
+        "precio": 25000,
+        "numero": 4,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "SIMPLE",
+        "estado": "DISPONIBLE",
+        "precio": 25000,
+        "numero": 5,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "SIMPLE",
+        "estado": "DISPONIBLE",
+        "precio": 25000,
+        "numero": 6,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "SIMPLE",
+        "estado": "DISPONIBLE",
+        "precio": 25000,
+        "numero": 7,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "SIMPLE",
+        "estado": "DISPONIBLE",
+        "precio": 25000,
+        "numero": 8,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "SIMPLE",
+        "estado": "DISPONIBLE",
+        "precio": 25000,
+        "numero": 9,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 45000,
+        "numero": 10,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 45000,
+        "numero": 11,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 45000,
+        "numero": 12,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 45000,
+        "numero": 13,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 45000,
+        "numero": 14,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "RESERVADO",
+        "precio": 45000,
+        "numero": 15,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 45000,
+        "numero": 16,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 45000,
+        "numero": 17,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 45000,
+        "numero": 18,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 45000,
+        "numero": 19,
+        "reparacion": false,
+        "limpia": true
+    },
+    {
+        "tipo": "DOBLE",
+        "estado": "DISPONIBLE",
+        "precio": 13860,
+        "numero": 30,
+        "reparacion": false,
+        "limpia": true
+    }
+]

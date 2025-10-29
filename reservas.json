@@ -1,0 +1,21 @@
+[{
+    "pasajero": {
+        "password": "123",
+        "nombreApellido": "Emmanuel Fossati",
+        "direccion": "Brown 4146",
+        "dni": 3970261,
+        "username": "emma2",
+        "nacionalidad": "Argentino"
+    },
+    "fechaInicio": "2024-11-12",
+    "id": 15,
+    "fechaFin": "2024-11-13",
+    "habitacion": {
+        "tipo": "DOBLE",
+        "estado": "RESERVADO",
+        "precio": 45000,
+        "numero": 15,
+        "reparacion": false,
+        "limpia": true
+    }
+}]
